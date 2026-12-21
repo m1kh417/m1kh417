@@ -8,7 +8,7 @@
 
 <br>
 
-<img align="right" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYmF6M3FhZmxlNmJkZGcxbXRpZTd6c3pnZGtjZGdjbW15aXNjemlpbCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/XKSPsk67cnCw0/giphy.gif" alt="GIF" width="400px" />
+<img align="right" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWEyZTc0bWZxdTNvM29mNDdzeDYwN3FhbzVraXExMHN3NWtzdnZmNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/FOXMwMtDpNTn7hcl5F/giphy.gif" alt="GIF" width="550px" />
 
 ─── ─── ─── ─── ─── ───
 
@@ -30,11 +30,11 @@
 
 ─── ─── ───
 
-
-
-<p style="text-align:   center"><em><b>My contact<em><b><p>
+<br>
 
 <div align="center">
+<p><em>My Contact<em></p>
+  <br
 <a href="mikhjavierss@yahoo.com">
     <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
 </a>
@@ -53,7 +53,7 @@
 </a>
 </div>
 
-<h3 style="color:green"> Skills 🛠️</h3>
+<h3> Skills 🛠️</h3>
 
 ---
 
@@ -65,9 +65,7 @@
   </a>
 </div>
 
-
-
-<h3 style="color:red">My Status 🔥</h3>
+<h3>My Status 🔥</h3>
 
 ---
 
@@ -78,10 +76,6 @@
   [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=M1KH417&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=dark)](https://github-stats-extended.vercel.app/api?username=M1KH417&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=dark)
 
 </div>  <br>
-
-<!--<img src="https://github-stats-extended.vercel.app/api?username=m1kh417&rank_icon=github&custom_title=My%20Github&show_icons=true&include_all_commits=true&theme=dark">
-<img src="https://github-stats-extended.vercel.app/api/top-langs?username=m1kh417&layout=compact&langs_count=4&theme=dark"> -->
-
 
 <h3 style="color:yellow">🐍 My Contributions</h3>
 
@@ -94,4 +88,3 @@
     <img alt="github-snake" src="https://raw.githubusercontent.com/m1kh417/m1kh417/output/github-contribution-grid-snake.svg" />
   </picture>
 </div>
-
