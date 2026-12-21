@@ -12,13 +12,15 @@
 
 ─── ─── ─── ─── ─── ───
 
-<p style="text-align:left width:80%"><em>Hey there! My name is Mikhail Javier! I have a passion for development and learning, always aiming to know more. My main goal is to become a complete professional in my field, always aiming to deliver solid projects.<em></p>
+<p style="text-align:left width:80%"><em>Hey there! My name is Mikhail Javier! Coding is my passion. <em></p>
 
 **Full Stack Developer** | **QA** | **MLOps**
 
 **Stacks:** *🐍 Python • ☕ Java • 🔩 Rust*
 
 **Main Focus**: *Web Applicatons | APIs | CI - CD*
+
+**Languages:** *Portugese(native) | English(Advanced)*
 
 🎮 *Gamer*
 
@@ -30,7 +32,7 @@
 
 
 
-<p style="text-align:center"><em><b>My contact<em><b><p>
+<p style="text-align:   center"><em><b>My contact<em><b><p>
 
 <div align="center">
 <a href="mikhjavierss@yahoo.com">
