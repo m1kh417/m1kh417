@@ -10,63 +10,78 @@
 
 <br>
 
-<img align="right" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYmF6M3FhZmxlNmJkZGcxbXRpZTd6c3pnZGtjZGdjbW15aXNjemlpbCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/XKSPsk67cnCw0/giphy.gif" alt="GIF" width="400px" />
+<img align="right" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWEyZTc0bWZxdTNvM29mNDdzeDYwN3FhbzVraXExMHN3NWtzdnZmNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/FOXMwMtDpNTn7hcl5F/giphy.gif" alt="GIF" width="450px" />
 
-──────── ────────
+─── ─── ─── ─── ─── ───
 
-**Mikhail Javier**
+<p style="text-align:left width:80%"><em>Hey there! My name is Mikhail Javier! Coding is my passion. <em></p>
 
-**BSE @Uninter** | **Full Stack Developer** | **QA Tester** | **MLOps**
+**Full Stack Developer** | **QA** | **MLOps**
 
-**Main Stacks**: Python | Java | Rust
+**Stacks:** *🐍 Python • ☕ Java • 🔩 Rust*
 
-**Aspiring Aspiring Graphic Designer**
+**Main Focus**: *Web Applicatons | APIs | CI - CD*
 
-**Gaming Enthusiast**
+**Languages:** *Portugese(native) | English(Advanced)*
 
-**Music and Book lover** 
+🎮 *Gamer*
 
-──────── ──────── ──────── 
+🎶 Music and Book lover
+
+🐉 D&D Dungeon Master
+
+─── ─── ───
+
+<br>
 
 <div align="center">
+<p><em>My Contact<em></p>
+  <br
 <a href="mikhjavierss@yahoo.com">
     <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
 </a>
 <a href="linkedin.com">
   <img alt="linkendin" src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=red"
 </a>
-<a href="linkedin.com">
-  <img alt="linkendin" src="https://img.shields.io/badge/Instagram-black?style=for-the-badge&logo=instagram&logoColor=white"
+<a href="instagram.com">
+  <img alt="instagram" src="https://img.shields.io/badge/Instagram-black?style=for-the-badge&logo=instagram&logoColor=white"
 </a>
-  <a href="linkedin.com">
-  <img alt="linkendin" src="https://img.shields.io/badge/Twitter/X-white?style=for-the-badge&logo=x&logoColor=blue"
+  <a href="x.com">
+  <img alt="x" src="https://img.shields.io/badge/Twitter/X-white?style=for-the-badge&logo=x&logoColor=blue"
 </a>
 </a>
-  <a href="linkedin.com">
-  <img alt="linkendin" src="https://img.shields.io/badge/Dev.to-black?style=for-the-badge&logo=dev.to&logoColor=purple"
+  <a href="dev.to">
+  <img alt="dev" src="https://img.shields.io/badge/Dev.to-black?style=for-the-badge&logo=dev.to&logoColor=purple"
 </a>
 </div>
-<hr>
 
-<h3>Language and Tools 🛠️⚙️</h3>
+<h3> Skills 🛠️</h3>
+
+---
+
 <br>
+
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,gitlab,docker,mysql,aws,html,css,javascript,bash,python,r,anaconda,java,"/>
+    <img src="https://skillicons.dev/icons?i=git,github,docker,html,css,javascript,python,java,angular,spring,postgres"/>
   </a>
 </div>
 
-<hr>
-
 <h3>My Status 🔥</h3>
+
+---
+
 <br>
 
-<img src="https://github-stats-extended.vercel.app/api?username=m1kh417&rank_icon=github&custom_title=My%20Github&show_icons=true&include_all_commits=true&theme=dark">
-<img src="https://github-stats-extended.vercel.app/api/top-langs?username=m1kh417&layout=compact&langs_count=4&theme=dark">
+<div align="center"> 
 
-<hr>
+  [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=M1KH417&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=dark)](https://github-stats-extended.vercel.app/api?username=M1KH417&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=dark)
 
-### 🐍 My Contributions
+</div>  <br>
+
+<h3 style="color:yellow">🐍 My Contributions</h3>
+
+---
 
 <div align="center">
   <picture>
@@ -75,4 +90,3 @@
     <img alt="github-snake" src="https://raw.githubusercontent.com/m1kh417/m1kh417/output/github-contribution-grid-snake.svg" />
   </picture>
 </div>
-
