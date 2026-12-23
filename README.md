@@ -1,24 +1,33 @@
 <div id="main_text" align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inconsolata&weight=500&size=50&duration=4000&pause=300&color=00ff00&center=true&vCenter=true&multiline=true&repeat=false&random=false&width=1600&height=140&lines=%22Programming+isn%27t+about+what+you+know;+but+what+you+can+figure+out%22" width="80%" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inconsolata&weight=500&size=50&duration=4000&pause=300&color=00ff00&center=true&vCenter=true&multiline=true&repeat=false&random=false&width=1600&height=140&lines=%22Programming+isn%27t+about+what+you+know;+but+what+you+can+figure+out%22" width="90%" alt="Typing SVG" />
 
-<br><br>
+    
 
-### *Hi! My name is Mikhail Javier!* 😄
+### *Hey there! Let's code something?*  
+
 
 </div>
 
-<br><br>
+<br>
 
 <img align="right" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYmF6M3FhZmxlNmJkZGcxbXRpZTd6c3pnZGtjZGdjbW15aXNjemlpbCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/XKSPsk67cnCw0/giphy.gif" alt="GIF" width="400px" />
 
-📚 BSE @ Uninter • Back-end dev • Data Analyst • MLOps • APIs<br><br>
-💻 Programing Languages: 🐍 Python • ☕ Java • 🔩 Rust<br><br>
-🎮 Gaming enthusiast<br><br>
-🎶 Music and art lover<br><br>
-📖 Always Reading<br><br>
-<em>Let' build some stuff!</em>
+──────── ────────
 
-<br><br>
+**Mikhail Javier**
+
+**BSE @Uninter** | **Full Stack Developer** | **QA Tester** | **MLOps**
+
+**Main Stacks**: Python | Java | Rust
+
+**Aspiring Aspiring Graphic Designer**
+
+**Gaming Enthusiast**
+
+**Music and Book lover** 
+
+──────── ──────── ──────── 
+
 <div align="center">
 <a href="mikhjavierss@yahoo.com">
     <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
