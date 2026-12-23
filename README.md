@@ -10,7 +10,7 @@
 
 <br>
 
-<img align="right" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWEyZTc0bWZxdTNvM29mNDdzeDYwN3FhbzVraXExMHN3NWtzdnZmNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/FOXMwMtDpNTn7hcl5F/giphy.gif" alt="GIF" width="450px" />
+<img align="right" src="https://giffiles.alphacoders.com/215/215911.gif" alt="tech_room.gif" width="450px" />
 
 ─── ─── ─── ─── ─── ───
 
