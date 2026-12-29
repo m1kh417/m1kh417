@@ -5,27 +5,34 @@
 
 </div><br>
 
-<img align="right" src="https://giffiles.alphacoders.com/215/215911.gif" alt="tech_room.gif" width="450px" />
-
-─── ─── ─── ─── ─── ───
-
-<p style="text-align:left width:80%"><em>Hey there! My name is Mikhail Javier! Coding is my passion. <em></p>
-
-**Full Stack Developer** | **QA** | **MLOps**
-
-**Stacks:** *🐍 Python • ☕ Java • 🔩 Rust*
-
-**Main Focus**: *Web Applications | APIs | CI - CD*
-
-**Languages:** *Portuguese(native) | English(Advanced)*
-
-🎮 *Gamer*
-
-🎶 Music and Book lover
-
-🐉 D&D Dungeon Master
-
-─── ─── ───
+<div align="center">
+<tr><td>
+<table>
+<tr>
+<td>
+<pre>
+<b>mikhail@github</b>
+--------------
+<b>Name: Mikhail Javier</b><br>  
+<b>Role</b>: Full Stack | QA | MLOps<br>
+<b>Focus</b>: Web apps, APIs, CI/CD<br>
+<b>Passion</b>: Coding<br>
+<b>Languages</b>: Portuguese (native) | English (advanced)
+--------------
+<b>Stack</b>: Python, Java, Rust<br>
+<b>Web</b>: HTML5, CSS3, JavaScript<br>
+<b>Frameworks</b>: Angular, Spring<br>
+<b>Database</b>: PostgreSQL<br>
+<b>Tools</b>: Git, GitHub, Docker
+--------------
+<b>Hobbies</b>: Gaming, music, books<br>
+<b>D&amp;D</b>: Dungeon Master<br>
+</pre>
+</td>
+<td><img align="right" src="https://giffiles.alphacoders.com/215/215911.gif" alt="tech_room.gif" width="450px" /></td>
+</tr>
+</table>
+</div>
 
 <br>
 
