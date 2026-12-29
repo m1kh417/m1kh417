@@ -8,10 +8,10 @@
 <table>
 <tr>
 <td align="center">
-<img src="./terminal.svg" alt="Perfil de Mikhail Javier: Full Stack, QA e MLOps" width="440" />
+<img src="./terminal.svg" alt="Perfil de Mikhail Javier: Full Stack, QA e MLOps" width="400px" />
 </td>
 <td align="center">
-<img src="https://giffiles.alphacoders.com/215/215911.gif" alt="tech_room.gif" width="350" />
+<img src="https://giffiles.alphacoders.com/215/215911.gif" alt="tech_room.gif" width="400px" />
 </td>
 </tr>
 </table>
