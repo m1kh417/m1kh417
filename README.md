@@ -4,35 +4,36 @@
 ### *Hey there! Let's code something?*  
 
 </div><br>
-
 <div align="center">
-<tr><td>
 <table>
 <tr>
-<td>
+<td align="left">
 <pre>
 <b>mikhail@github</b>
 --------------
-<b>Name: Mikhail Javier</b><br>  
-<b>Role</b>: Full Stack | QA | MLOps<br>
-<b>Focus</b>: Web apps, APIs, CI/CD<br>
-<b>Passion</b>: Coding<br>
+<b>Name: Mikhail Javier</b>
+<b>Role</b>: Full Stack | QA | MLOps
+<b>Focus</b>: Web apps, APIs, CI/CD
+<b>Passion</b>: Coding
 <b>Languages</b>: Portuguese (native) | English (advanced)
 --------------
-<b>Stack</b>: Python, Java, Rust<br>
-<b>Web</b>: HTML5, CSS3, JavaScript<br>
-<b>Frameworks</b>: Angular, Spring<br>
-<b>Database</b>: PostgreSQL<br>
+<b>Stack</b>: Python, Java, Rust
+<b>Web</b>: HTML5, CSS3, JavaScript
+<b>Frameworks</b>: Angular, Spring
+<b>Database</b>: PostgreSQL
 <b>Tools</b>: Git, GitHub, Docker
 --------------
-<b>Hobbies</b>: Gaming, music, books<br>
-<b>D&amp;D</b>: Dungeon Master<br>
+<b>Hobbies</b>: Gaming, music, books
+<b>D&amp;D</b>: Dungeon Master
 </pre>
 </td>
-<td><img align="right" src="https://giffiles.alphacoders.com/215/215911.gif" alt="tech_room.gif" width="450px" /></td>
+<td>
+<img src="https://giffiles.alphacoders.com/215/215911.gif" alt="tech_room.gif" width="420px" />
+</td>
 </tr>
 </table>
 </div>
+
 
 <br>
 
