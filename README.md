@@ -7,28 +7,11 @@
 <div align="center">
 <table>
 <tr>
-<td align="left">
-<pre>
-<b>mikhail@github</b>
---------------
-<b>Name: Mikhail Javier</b>
-<b>Role</b>: Full Stack | QA | MLOps
-<b>Focus</b>: Web apps, APIs, CI/CD
-<b>Passion</b>: Coding
-<b>Languages</b>: Portuguese (native) | English (advanced)
---------------
-<b>Stack</b>: Python, Java, Rust
-<b>Web</b>: HTML5, CSS3, JavaScript
-<b>Frameworks</b>: Angular, Spring
-<b>Database</b>: PostgreSQL
-<b>Tools</b>: Git, GitHub, Docker
---------------
-<b>Hobbies</b>: Gaming, music, books
-<b>D&amp;D</b>: Dungeon Master
-</pre>
+<td align="center">
+<img src="./terminal.svg" alt="Perfil de Mikhail Javier: Full Stack, QA e MLOps" width="440" />
 </td>
-<td>
-<img src="https://giffiles.alphacoders.com/215/215911.gif" alt="tech_room.gif" width="350px" />
+<td align="center">
+<img src="https://giffiles.alphacoders.com/215/215911.gif" alt="tech_room.gif" width="350" />
 </td>
 </tr>
 </table>
