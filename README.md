@@ -28,7 +28,7 @@
 </pre>
 </td>
 <td>
-<img src="https://giffiles.alphacoders.com/215/215911.gif" alt="tech_room.gif" width="400px" />
+<img src="https://giffiles.alphacoders.com/215/215911.gif" alt="tech_room.gif" width="350px" />
 </td>
 </tr>
 </table>
