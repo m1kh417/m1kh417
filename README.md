@@ -56,14 +56,17 @@
 <h3>My Status 🔥</h3>
 
 ---
-
 <br>
 
-<div align="center"> 
+<div align="center">
+  <a href="https://github-stats-extended.vercel.app/api?username=M1KH417&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=dark">
+    <img height="175" src="https://github-stats-extended.vercel.app/api?username=M1KH417&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=dark" alt="GitHub Stats" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img height="175" src="https://readme-stats-github.pages.dev/api/top-langs?username=m1kh417&theme=dark" alt="Top Languages" />
+</div>
 
-  [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=M1KH417&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=dark)](https://github-stats-extended.vercel.app/api?username=M1KH417&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=dark)
-
-</div>  <br>
+<br>
 
 <h3 style="color:yellow">🐍 My Contributions</h3>
 
