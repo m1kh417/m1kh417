@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="460" height="388" viewBox="0 0 460 388" role="img" aria-label="Perfil de Mikhail Javier" xmlns:c2pa="http://c2pa.org/manifest">
-<style>text{font-family:Consolas,Menlo,"DejaVu Sans Mono",monospace;font-size:14px;fill:#b7f5c4;white-space:pre}.k{fill:#39d353;font-weight:700}.d{fill:#238636}</style>
-<rect width="460" height="388" rx="10" fill="#0d1117" stroke="#238636"/>
+<style>text{font-family:Consolas,Menlo,"DejaVu Sans Mono",monospace;font-size:14px;fill:#07bde6;white-space:pre}.k{fill:#3e39d3;font-weight:700}.d{fill:#0707e6}</style>
+<rect width="460" height="388" rx="10" fill="#0d1117" stroke="#0902d1"/>
 <clipPath id="c0"><rect x="20" y="16" height="22" width="0"><animate attributeName="width" values="0.0;8.4;16.8;25.2;33.6;42.0;50.4;58.8;67.2;75.6;84.0;92.4;100.8;109.2;117.6" calcMode="discrete" begin="0.30s" dur="0.42s" fill="freeze"/></rect></clipPath>
 <text x="20" y="32" xml:space="preserve" textLength="117.6" lengthAdjust="spacingAndGlyphs" clip-path="url(#c0)"><tspan class="k">mikhail@github</tspan></text>
 <clipPath id="c1"><rect x="20" y="38" height="22" width="0"><animate attributeName="width" values="0.0;8.4;16.8;25.2;33.6;42.0;50.4;58.8;67.2;75.6;84.0;92.4;100.8;109.2;117.6" calcMode="discrete" begin="0.80s" dur="0.42s" fill="freeze"/></rect></clipPath>
